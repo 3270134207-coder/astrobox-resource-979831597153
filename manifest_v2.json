@@ -1,0 +1,40 @@
+{
+  "item": {
+    "id": "979831597153",
+    "restype": "watchface",
+    "name": "ALYX",
+    "description": "ALYX-表盘 - 伪3d第一人称体感射击游戏\n\n快应用的ALYX大改后的表盘版本。之前不知道表盘的接口比快应用多，性能也更好，js误我🙂。顺手还做了个表盘。\n\n总之更好的画面还有更好的帧数，还有真的9轴。\n\n《ALYX》是一款专为小米手环打造的伪 3D 第一人称射击生存游戏。你将在狭窄走廊中迎击一波又一波敌人，通过体感瞄准、点击开火与点击弹药条换弹完成高压战斗。游戏节奏紧凑，连击与波次可持续累积，还有连击奖励，通过波次获得的点数可以升级。带来轻量却上头的腕上 FPS 体验。美术设计参考了《半条命：ALYX》。\n\n敌人：侦察机、孢子、猎头蟹、手雷。\n\n偶尔有卡顿、暂时性黑屏是正常的",
+    "preview": [
+      "media/IMG_20261128_201751.png"
+    ],
+    "icon": "media/IMG_20261128_201454.png",
+    "cover": "media/IMG_20261128_204031.png",
+    "author": [
+      {
+        "name": "bandbbs_3761740",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/ALYX-Band10-1.0.0.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/ALYX-Band10-1.0.0.bin",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/ALYX-Band10-1.0.0.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
